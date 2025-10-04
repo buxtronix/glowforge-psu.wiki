@@ -71,5 +71,4 @@ current sensing.
 This is a (reverse engineered) schematic of the high voltage section. Note a number of
 components are potted within the flyback assembly.
 
-<img width="1226" height="560" alt="image" src="https://github.com/user-attachments/assets/c5d339f2-a602-44e4-bcac-8ce3d3048e17" />
-
+<img width="1114" height="470" alt="image" src="https://github.com/user-attachments/assets/58aa617a-f5a0-4f9e-ab10-834a5fe50445" />
