@@ -59,3 +59,17 @@ losses. The good news is that the compound is a type of clear silicone which mak
 to see whats inside, and it's soft enough to cut into for potential repairs. However for
 easy access, the white (nylon?) side would need to be cut away.
 
+### Return/sense
+
+The cathode of the tube returns to the power supply via a relatively thin white wire. This
+passes through a 25k ballast resistor mounted on the left rail. Once in the supply, the
+return is split by two resistors with one to ground and the other into a circuit used for
+current sensing.
+
+### Schematic
+
+This is a (reverse engineered) schematic of the high voltage section. Note a number of
+components are potted within the flyback assembly.
+
+<img width="1226" height="560" alt="image" src="https://github.com/user-attachments/assets/c5d339f2-a602-44e4-bcac-8ce3d3048e17" />
+
