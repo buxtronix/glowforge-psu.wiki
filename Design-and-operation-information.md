@@ -59,6 +59,10 @@ losses. The good news is that the compound is a type of clear silicone which mak
 to see whats inside, and it's soft enough to cut into for potential repairs. However for
 easy access, the white (nylon?) side would need to be cut away.
 
+[This potting compound](https://www.aliexpress.com/item/1005007476820200.html) from
+Aliexpress seems to be almost identical to the original compound - I bought some and
+after curing both seem to have identical properties.
+
 ### Return/sense
 
 The cathode of the tube returns to the power supply via a relatively thin white wire. This
